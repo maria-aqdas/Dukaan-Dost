@@ -8,7 +8,7 @@ Dukaan Dost helps small shop owners manage their stock, predict future product d
 
 ## 💡 What Does Dukaan Dost Do?
                         
-Running a small grocery shop can be challenging. Shopkeepers need to know which products will sell, which items might run out, and how much stock they should order.
+Running a small grocery shop can be challenging. Shopkeepers need to know which products will sell, which items might run out, and how much stock they should order.                    
 
 Dukaan Dost makes this process easier! 🌟
 
