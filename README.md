@@ -4,7 +4,7 @@
               
 Dukaan Dost helps small shop owners manage their stock, predict future product demand, and decide when and how much to restock.
 
-🏆 Built for the **AMD Developer Hackathon ACT III**, Track 3: *Reinvent Commerce*.
+🏆 Built for the **AMD Developer Hackathon ACT III**, Track 3: *Reinvent Commerce*.                            
 
 ## 💡 What Does Dukaan Dost Do?                    
                         
