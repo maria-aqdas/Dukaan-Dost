@@ -6,7 +6,7 @@ Dukaan Dost helps small shop owners manage their stock, predict future product d
 
 🏆 Built for the **AMD Developer Hackathon ACT III**, Track 3: *Reinvent Commerce*.
 
-## 💡 What Does Dukaan Dost Do?
+## 💡 What Does Dukaan Dost Do?                    
                         
 Running a small grocery shop can be challenging. Shopkeepers need to know which products will sell, which items might run out, and how much stock they should order.                    
 
